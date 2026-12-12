@@ -7,7 +7,7 @@ plugins {
     id 'org.asciidoctor.jvm.convert' version '4.0.5'
     id 'net.ltgt.errorprone' version '5.1.1'
     id 'net.researchgate.release' version '3.2.0'
-    id 'com.gorylenko.gradle-git-properties' version '4.0.1'
+    id 'com.gorylenko.gradle-git-properties' version '4.0.2'
     id 'java'
     id 'jacoco'
 }
